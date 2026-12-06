@@ -1,0 +1,12 @@
+catboost
+ipython
+lightgbm==4.7.0
+matplotlib
+numpy
+optuna
+pandas
+pyarrow
+scikit-learn
+seaborn
+xgboost
+zstandard

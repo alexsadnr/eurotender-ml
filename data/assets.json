@@ -1,0 +1,132 @@
+{
+  "release": "https://github.com/alexsadnr/eurotender-ml/releases/tag/data-2026-12-13",
+  "download_base": "https://github.com/alexsadnr/eurotender-ml/releases/download/data-2026-12-13/",
+  "files": [
+    {
+      "path": "team_training.parquet",
+      "asset": "team_training.parquet",
+      "bytes": 97281215,
+      "sha256": "1ebd3bdf674ce98f1d1014cc33e04234abf75bfb72c0617fdd10e67a9471282a",
+      "group": "model"
+    },
+    {
+      "path": "best_features_by_model.csv",
+      "asset": "best_features_by_model.csv",
+      "bytes": 5533,
+      "sha256": "a1a2a35b1ae13eb24450c0d14679384d0333d425073ecf2fd5d4880c4521c394",
+      "group": "model"
+    },
+    {
+      "path": "outputs/optuna_full_trials.log",
+      "asset": "optuna_full_trials.log",
+      "bytes": 958266,
+      "sha256": "385ccb23398302587aaac61dd34ee10dc79ff31689f40d777ec2d8d9a9e8c743",
+      "group": "model"
+    },
+    {
+      "path": "eqi_cati_country_2010_2024.csv",
+      "asset": "eqi_cati_country_2010_2024.csv",
+      "bytes": 28306,
+      "sha256": "118e867e79831a81df6039f65220cf326ab8254c9a706da83fca7852812b8179",
+      "group": "model"
+    },
+    {
+      "path": "eqi_regional_survey_2024.csv",
+      "asset": "eqi_regional_survey_2024.csv",
+      "bytes": 13327,
+      "sha256": "44dd18f21d7e9f41549f4214d3d3eb95ca23823530a70fee77f27c2c139471d6",
+      "group": "model"
+    },
+    {
+      "path": "eurobarometer_business_2022_2026.csv",
+      "asset": "eurobarometer_business_2022_2026.csv",
+      "bytes": 13883,
+      "sha256": "2bdefa446ed144433b6031a74c9a91b3fa3f14c6d1ab329014005d9df6faacec",
+      "group": "model"
+    },
+    {
+      "path": "qog_standard_ts_wdi_15.csv",
+      "asset": "qog_standard_ts_wdi_15.csv",
+      "bytes": 249607,
+      "sha256": "2180992e7d91b9bcd5a9826334e5e5a9a44a016e159f03b4c57efa8fbaa93454",
+      "group": "model"
+    },
+    {
+      "path": "single_market_scoreboard.csv",
+      "asset": "single_market_scoreboard.csv",
+      "bytes": 8440,
+      "sha256": "d122d2e2471c1bef8fc3ec832698f51b7159b7543fd4146e0abada94bcf0b54a",
+      "group": "model"
+    },
+    {
+      "path": "wgi_2026_five_scores.csv",
+      "asset": "wgi_2026_five_scores.csv",
+      "bytes": 425699,
+      "sha256": "5a3b1710e2e7a00902f8ea9113bc46cb26c4c00e3315611d2fe1b44c18c7fd42",
+      "group": "model"
+    },
+    {
+      "path": "ted_notices.parquet",
+      "asset": "ted_notices.parquet",
+      "bytes": 906973803,
+      "sha256": "ed667951ef6580f8cc325af2596660cf614afda31947d3fbecb6674af14b0b64",
+      "group": "eda"
+    },
+    {
+      "path": "ted_ml_features.parquet",
+      "asset": "ted_ml_features.parquet",
+      "bytes": 314611536,
+      "sha256": "23c2f6c350ead694d83041f092cc945e5b43687b09bba747addd7d6053b330be",
+      "group": "eda"
+    },
+    {
+      "path": "ted_changes.parquet",
+      "asset": "ted_changes.parquet",
+      "bytes": 55424058,
+      "sha256": "3b81d495731f19395001ae36cbea3a818730c0394bdcf442741287961ff8fd07",
+      "group": "eda"
+    },
+    {
+      "path": "ted_change_chains.parquet",
+      "asset": "ted_change_chains.parquet",
+      "bytes": 2815688,
+      "sha256": "7451fd24a62632b65819612ad9a09139de13cb02ea56e3cba6b6eaea9ea4aa7f",
+      "group": "eda"
+    },
+    {
+      "path": "eurotender_f_tfidf.parquet",
+      "asset": "eurotender_f_tfidf.parquet",
+      "bytes": 246324066,
+      "sha256": "e026e91ed8139efd6cc90cdf0f252030eab280fdf917b8748cc15997086f6ea7",
+      "group": "eda"
+    },
+    {
+      "path": "team_anomalies.parquet",
+      "asset": "team_anomalies.parquet",
+      "bytes": 2395698,
+      "sha256": "555042feb20258382b686a8703f6525925497ac291d02b811316f63cbaee6b46",
+      "group": "eda"
+    },
+    {
+      "path": "ted_ml_scope.json",
+      "asset": "ted_ml_scope.json",
+      "bytes": 479,
+      "sha256": "a31dcd332dcdc31c4242862ac679e4d35548a50a4392f226b1c03f828d2a3bf4",
+      "group": "eda"
+    },
+    {
+      "path": "MANIFEST.json",
+      "asset": "MANIFEST.json",
+      "bytes": 15684801,
+      "sha256": "d8714b4211db5385db2b55d4da356b622b6229e8128c9ef1885765389b73e79e",
+      "group": "eda"
+    },
+    {
+      "path": "03-enrichment-020.tar.zst",
+      "asset": "03-enrichment-020.tar.zst",
+      "bytes": 1490188288,
+      "sha256": "07218034626b9bc66b76318edc306c8fbf896e5bf855c571eb696e4f5fbb559f",
+      "group": "eda"
+    }
+  ]
+}

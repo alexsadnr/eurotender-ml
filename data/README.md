@@ -55,3 +55,8 @@ python data/download.py --dest downloads
 | [03-enrichment-020.tar.zst](https://github.com/alexsadnr/eurotender-ml/releases/download/data-2026-12-13/03-enrichment-020.tar.zst) | Архивная часть с таблицей лотов |
 
 Релиз охватывает файлы, перечисленные выше. В прежней папке Drive также находятся промежуточные выгрузки и исходные XML-архивы за пределами этого списка.
+
+## Анализ качества по группам
+
+Ноутбук [part4_ap.ipynb](../part4_ap.ipynb) использует [stage4_ap_inputs.parquet](stage4_ap_inputs.parquet)
+из репозитория. Это восемь столбцов исходной таблицы `selected_features.parquet`, включая готовый скор ансамбля, разбиение и метку. Все 661 991 строки сохранены в исходном порядке.

@@ -36,6 +36,7 @@
 | Данные, разметка, EDA, аномалии и сборка модельной таблицы | [eurotender_team.ipynb](eurotender_team.ipynb) | [Открыть](https://colab.research.google.com/github/alexsadnr/eurotender-ml/blob/main/eurotender_team.ipynb) |
 | Признаки, Optuna, сравнение ансамблей и итоговый тест | [ML_Feat.ipynb](ML_Feat.ipynb) | [Открыть](https://colab.research.google.com/github/alexsadnr/eurotender-ml/blob/main/ML_Feat.ipynb) |
 | SHAP трёх моделей и локальные объяснения LIME | [vlad_interpretation.ipynb](vlad_interpretation.ipynb) | [Открыть](https://colab.research.google.com/github/alexsadnr/eurotender-ml/blob/main/vlad_interpretation.ipynb) |
+| Качество ансамбля по группам, ложные тревоги и пропуски | [part4_ap.ipynb](part4_ap.ipynb) | [Открыть](https://colab.research.google.com/github/alexsadnr/eurotender-ml/blob/main/part4_ap.ipynb) |
 
 Данные лежат в [GitHub Releases](https://github.com/alexsadnr/eurotender-ml/releases/tag/data-2026-12-13). В [каталоге данных](data/README.md) есть ссылки на файлы, команда загрузки с проверкой SHA-256 и настройки Colab. Зависимости основного пайплайна перечислены в [requirements.txt](requirements.txt).
 
@@ -45,13 +46,15 @@
 
 **Интерпретация.** Ноутбук Влада содержит сохранённые результаты. Для повторного запуска скачайте данные из релиза и укажите путь через `TED_ARCHIVE_DIR`. Ноутбук загрузит [model_config.json](model_config.json) из репозитория. При локальном запуске можно положить конфиг в рабочую папку. Выполните установку зависимостей, подготовку признаков до раздела «Перебор признаков» и ячейки загрузки конфига и обучения моделей. После этого последнюю ячейку LIME для LightGBM можно запустить отдельно. На проверенном примере локальный R² LIME составил 0,298. В исходных локальных SHAP-графиках CatBoost и LightGBM позиции строк берутся из разных таблиц, поэтому эти графики требуют сверки с исходными извещениями.
 
+**Разбор ошибок.** `part4_ap.ipynb` читает [срез с сохранёнными прогнозами](data/stage4_ap_inputs.parquet) и воспроизводит анализ по месяцам, странам и типам процедур на 102 141 тестовом извещении.
+
 ## Вклад команды
 
 - **Александр ([@alexsadnr](https://github.com/alexsadnr))** — собрал датасет TED в Parquet, добавил страновые показатели, подготовил категориальные признаки и отобрал наборы для трёх моделей. Сравнил ансамбли на `val`, оценил выбранный вариант на `test` и построил графики.
 - **Амир Нигматуллин ([@lupimee](https://github.com/lupimee))** — провёл EDA, исследовал аномалии с помощью IQR и Isolation Forest и занимался подбором гиперпараметров в Optuna.
-- **Мария ([@mashausti](https://github.com/mashausti))** — интерпретировала результаты проекта.
-- **Владислав Ашихмин ([@AshikhminVlad](https://github.com/AshikhminVlad))** — подготовил ноутбук с интерпретацией CatBoost, LightGBM и XGBoost и локальными объяснениями LIME.
+- **Мария ([@mashausti](https://github.com/mashausti))** — оценила ансамбль на отложенном тесте по месяцам, странам и типам процедур и сопоставила AP с долей исправлений в каждой группе. Разобрала ложные тревоги и пропуски в очереди ручной проверки, сравнила полноту по группам и проверила, как ошибки связаны с историей заказчика. Сформулировала сильные стороны и ограничения модели и подготовила командную презентацию.
+- **Владислав Ашихмин ([@AshikhminVlad](https://github.com/AshikhminVlad))** — рассчитал SHAP для CatBoost, LightGBM и XGBoost и сравнил, какие признаки влияют на прогноз каждой модели. Подготовил примеры локальных SHAP-объяснений для верных прогнозов и ложных тревог и написал исходные блоки LIME для CatBoost и LightGBM.
 
 ## Презентация
 
-Ссылка на командную презентацию появится после того, как Мария пришлёт файл.
+Командная презентация включает постановку задачи, данные, схему валидации, эксперименты, результаты на тесте и разбор ошибок. [Скачать презентацию PowerPoint](presentation/eurotender-defense.pptx?raw=true)

@@ -1,6 +1,7 @@
 catboost
 ipython
 lightgbm==4.7.0
+lime
 matplotlib
 numpy
 optuna
@@ -8,5 +9,6 @@ pandas
 pyarrow
 scikit-learn
 seaborn
+shap
 xgboost
 zstandard
